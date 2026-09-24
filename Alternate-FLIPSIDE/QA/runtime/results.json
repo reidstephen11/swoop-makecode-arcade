@@ -1,0 +1,160 @@
+[
+  {
+    "name": "controls",
+    "variant": "starter",
+    "mode": "flip",
+    "seconds": 3,
+    "last": {
+      "t": 3305,
+      "score": 2,
+      "life": 3,
+      "y": 26,
+      "vy": 0,
+      "ceiling": 1
+    },
+    "checks": [],
+    "maxEnemies": 1,
+    "errors": []
+  },
+  {
+    "name": "protection",
+    "variant": "protection",
+    "mode": "idle",
+    "seconds": 2,
+    "last": {
+      "t": 2254,
+      "score": 2,
+      "life": 1,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0
+    },
+    "checks": [
+      "CHECK double life=2",
+      "CHECK catch gain=1 life=2",
+      "CHECK during life=2",
+      "CHECK expired life=1"
+    ],
+    "maxEnemies": 2,
+    "errors": []
+  },
+  {
+    "name": "starter-bot",
+    "variant": "starter",
+    "mode": "bot",
+    "seconds": 16,
+    "last": {
+      "t": 16303,
+      "score": 7,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0
+    },
+    "checks": [],
+    "maxEnemies": 2,
+    "errors": []
+  },
+  {
+    "name": "checkpoint",
+    "variant": "checkpoint",
+    "mode": "bot",
+    "seconds": 27,
+    "last": {
+      "t": 19657,
+      "score": 9,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0
+    },
+    "checks": [],
+    "maxEnemies": 2,
+    "errors": []
+  },
+  {
+    "name": "combined",
+    "variant": "combined",
+    "mode": "bot",
+    "seconds": 24,
+    "last": {
+      "t": 13518,
+      "score": 9,
+      "life": 3,
+      "y": 26,
+      "vy": 0,
+      "ceiling": 1
+    },
+    "checks": [],
+    "maxEnemies": 2,
+    "errors": []
+  },
+  {
+    "name": "brake",
+    "variant": "brake",
+    "mode": "brake",
+    "seconds": 4,
+    "last": {
+      "t": 4277,
+      "score": 1,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0
+    },
+    "checks": [],
+    "maxEnemies": 1,
+    "errors": []
+  },
+  {
+    "name": "timer",
+    "variant": "timer",
+    "mode": "idle",
+    "seconds": 5,
+    "last": {
+      "t": 2954,
+      "score": 1,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0
+    },
+    "checks": [],
+    "maxEnemies": 1,
+    "errors": []
+  },
+  {
+    "name": "lives",
+    "variant": "lives",
+    "mode": "idle",
+    "seconds": 1.5,
+    "last": {
+      "t": 1737,
+      "score": 1,
+      "life": 5,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0
+    },
+    "checks": [],
+    "maxEnemies": 0,
+    "errors": []
+  },
+  {
+    "name": "win2",
+    "variant": "win2",
+    "mode": "bot",
+    "seconds": 7,
+    "last": {
+      "t": 4168,
+      "score": 1,
+      "life": 3,
+      "y": 26,
+      "vy": 0,
+      "ceiling": 1
+    },
+    "checks": [],
+    "maxEnemies": 1,
+    "errors": []
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "text": "240058Playerspriteof kindrobot4894robot530Batteryspriteof kindfirstCharge8094firstCharge0scrollSpeed",
+    "rect": {
+      "x": 562,
+      "y": 74,
+      "width": 682.621826171875,
+      "height": 693,
+      "top": 74,
+      "right": 1244.621826171875,
+      "bottom": 767,
+      "left": 562
+    }
+  },
+  {
+    "text": "gateEveryEnemyspriteof kinddrone16050% chancedrone26setytodrone94setytodrone0scrollSpeed-droneONEdit",
+    "rect": {
+      "x": 1284.699951171875,
+      "y": 74,
+      "width": 609.16650390625,
+      "height": 723.6000366210938,
+      "top": 74,
+      "right": 1893.866455078125,
+      "bottom": 797.6000366210938,
+      "left": 1284.699951171875
+    }
+  },
+  {
+    "text": "6000Batteryspriteof kindbonus16060bonus0scrollSpeed-bonusONEdit toggle: ONsetauto destroysetvx (velo",
+    "rect": {
+      "x": 1934.5,
+      "y": 74,
+      "width": 581.807861328125,
+      "height": 268.20001220703125,
+      "top": 74,
+      "right": 2516.307861328125,
+      "bottom": 342.20001220703125,
+      "left": 1934.5
+    }
+  },
+  {
+    "text": "roboty26‏<robot26robot0setvy (velocity y)tosetytoroboty94‏>robot94robot0setvy (velocity y)tosetytoif",
+    "rect": {
+      "x": 2557.300048828125,
+      "y": 74,
+      "width": 398.910888671875,
+      "height": 417.6000061035156,
+      "top": 74,
+      "right": 2956.2109375,
+      "bottom": 491.6000061035156,
+      "left": 2557.300048828125
+    }
+  },
+  {
+    "text": "ceilingnotrobotimageceilingrobot-180setvy (velocity y)torobot180setvy (velocity y)torobot180starttra",
+    "rect": {
+      "x": 562,
+      "y": 838.1000366210938,
+      "width": 497.2008056640625,
+      "height": 419.39996337890625,
+      "top": 838.1000366210938,
+      "right": 1059.2008056640625,
+      "bottom": 1257.5,
+      "left": 562
+    }
+  },
+  {
+    "text": "spritePlayerotherSpriteBatteryotherSprite1001change score bydestroywithwarm radialeffect formsonof k",
+    "rect": {
+      "x": 1099.300048828125,
+      "y": 838.1000366210938,
+      "width": 653.8359375,
+      "height": 165.5999755859375,
+      "top": 838.1000366210938,
+      "right": 1753.135986328125,
+      "bottom": 1003.7000122070312,
+      "left": 1099.300048828125
+    }
+  },
+  {
+    "text": "spritePlayerotherSpriteEnemyotherSpritetime since start (ms)safeUntil‏≥time since start (ms)1000+-1s",
+    "rect": {
+      "x": 1794.10009765625,
+      "y": 838.1000366210938,
+      "width": 661.739013671875,
+      "height": 424.79998779296875,
+      "top": 838.1000366210938,
+      "right": 2455.839111328125,
+      "bottom": 1262.9000244140625,
+      "left": 1794.10009765625
+    }
+  }
+]

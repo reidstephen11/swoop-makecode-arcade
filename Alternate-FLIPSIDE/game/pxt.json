@@ -1,0 +1,18 @@
+{
+    "name": "FLIPSIDE",
+    "version": "0.0.0",
+    "description": "Flip the magnetic robot. Collect charges. Dodge drones. Make it yours.",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}

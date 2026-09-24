@@ -1,0 +1,5 @@
+using project: /private/tmp/flipside-build/pxt.json
+using config: /private/tmp/flipside-build/mkc.json
+using editor: https://arcade.makecode.com/ v4.1.17
+write /private/tmp/flipside-build/built/binary.js
+Build OK

@@ -1,0 +1,367 @@
+{
+  "last": {
+    "t": 11445,
+    "score": 2,
+    "life": 1,
+    "y": 94,
+    "vy": 0,
+    "ceiling": 0
+  },
+  "logs": [],
+  "states": [
+    {
+      "elapsed": 0,
+      "t": 1,
+      "score": 0,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 2,
+          "x": 75.94921875,
+          "y": 94,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 155.94921875,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 94,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 0.26,
+      "t": 353,
+      "score": 0,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 2,
+          "x": 58.58984375,
+          "y": 94,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 138.58984375,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 94,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 0.492,
+      "t": 526,
+      "score": 1,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 127.71484375,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "id": 4,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 94,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 0.616,
+      "t": 610,
+      "score": 1,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 121.58203125,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "id": 4,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 94,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 1.036,
+      "t": 1303,
+      "score": 1,
+      "life": 3,
+      "y": 94,
+      "vy": 0,
+      "ceiling": 0,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 86.29296875,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "id": 4,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 94,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 1.44,
+      "t": 1561,
+      "score": 1,
+      "life": 3,
+      "y": 60.18359375,
+      "vy": -180,
+      "ceiling": 1,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 71.71484375,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "id": 4,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "id": 5,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 60.18359375,
+          "vx": 0,
+          "vy": -180
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 1.662,
+      "t": 1910,
+      "score": 1,
+      "life": 3,
+      "y": 26,
+      "vy": 0,
+      "ceiling": 1,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": 50.65234375,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "id": 4,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "id": 5,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 26,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    },
+    {
+      "elapsed": 2.359,
+      "t": 2871,
+      "score": 1,
+      "life": 3,
+      "y": 26,
+      "vy": 0,
+      "ceiling": 1,
+      "sprites": [
+        {
+          "kind": 1003,
+          "id": 3,
+          "x": -3.38671875,
+          "y": 60,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1002,
+          "id": 6,
+          "x": 134.1953125,
+          "y": 94,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1003,
+          "id": 7,
+          "x": 134.1953125,
+          "y": 26,
+          "vx": -58,
+          "vy": 0
+        },
+        {
+          "kind": 1000,
+          "id": 0,
+          "x": 48,
+          "y": 26,
+          "vx": 0,
+          "vy": 0
+        },
+        {
+          "id": 1,
+          "x": null,
+          "y": null,
+          "vx": null,
+          "vy": null
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
